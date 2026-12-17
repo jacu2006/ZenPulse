@@ -1,16 +1,69 @@
-# React + Vite
+﻿<p align="center">
+  <img src="docs/screenshots/Logo.png" alt="ZenPulse Logo" width="120" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<h1 align="center">ZenPulse</h1>
 
-Currently, two official plugins are available:
+<p align="center">
+  <strong>Gestor de energía personal, enfoque y bienestar para Android.</strong><br />
+  Organiza tus tareas según tu nivel de energía, mantén sesiones de concentración y recarga cuando lo necesites.
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<p align="center">
+  <a href="https://zenpulseapp.netlify.app/"><strong>Descargar la app desde la Landing Page</strong></a>
+</p>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Descarga
 
-## Expanding the ESLint configuration
+Puedes descargar la aplicación directamente desde su página oficial:
+**[https://zenpulseapp.netlify.app/](https://zenpulseapp.netlify.app/)**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ¿Qué hace ZenPulse?
+
+ZenPulse te ayuda a gestionar tu productividad diaria sin agotarte, adaptando tu flujo de trabajo a tu estado físico y mental:
+
+- **Panel de Energía (Dashboard):** Visualiza tu estado actual, progreso diario y nivel.
+- **Modo Enfoque (Focus View & Focus Card):** Sesiones de concentración dedicadas para avanzar en tus tareas prioritarias.
+- **Registro de Ánimo (Mood Check):** Monitorea cómo te sientes para ajustar tu carga de trabajo.
+- **Modo Recarga (Recharge Mode):** Espacios guiados para descansar y recuperar energía.
+- **Depósito de Tareas (Task Deposit):** Guarda y organiza pendientes según la energía que requieren.
+- **Resumen y Niveles (Summary & Level Details):** Revisa tu historial, logros y evolución.
+- **Notificaciones Locales y Háptica:** Recordatorios nativos en Android y retroalimentación táctil.
+- **Tema Claro y Oscuro:** Interfaz adaptable para usarla cómodamente a cualquier hora.
+
+## Capturas de pantalla
+
+### Modo Claro
+<p align="center">
+  <img src="docs/screenshots/claro_1.jpg" alt="ZenPulse Modo Claro 1" width="250" />
+  <img src="docs/screenshots/claro_2.jpg" alt="ZenPulse Modo Claro 2" width="250" />
+  <img src="docs/screenshots/claro_3.jpg" alt="ZenPulse Modo Claro 3" width="250" />
+</p>
+
+### Modo Oscuro
+<p align="center">
+  <img src="docs/screenshots/oscuro_1.jpg" alt="ZenPulse Modo Oscuro 1" width="250" />
+  <img src="docs/screenshots/oscuro_2.jpg" alt="ZenPulse Modo Oscuro 2" width="250" />
+  <img src="docs/screenshots/oscuro_3.jpg" alt="ZenPulse Modo Oscuro 3" width="250" />
+</p>
+
+## Stack Tecnológico
+
+- **Frontend:** React 19, Vite, Tailwind CSS v4, Framer Motion, Lucide Icons
+- **Móvil (Android):** Capacitor 8 (`@capacitor/android`, `@capacitor/local-notifications`, `@capacitor/haptics`, `@capacitor/status-bar`)
+
+## Desarrollo local
+
+```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar en modo desarrollo (web)
+npm run dev
+
+# Compilar para producción y sincronizar con Android
+npm run build
+npx cap sync android
+```
